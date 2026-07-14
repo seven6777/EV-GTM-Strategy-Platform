@@ -1,0 +1,22 @@
+{
+  "weights": {
+    "price_fit": 0.35,
+    "user_fit": 0.20,
+    "usage_fit": 0.25,
+    "competitive_fit": 0.20
+  },
+  "user_fit": {
+    "premium_technology": {"tier1": 100, "new_tier1": 90, "tier2": 65, "tier3+": 40},
+    "mainstream_value": {"tier1": 75, "new_tier1": 90, "tier2": 100, "tier3+": 90},
+    "family_practical": {"tier1": 80, "new_tier1": 95, "tier2": 100, "tier3+": 85}
+  },
+  "powertrain_infrastructure": {
+    "BEV": {"high": 100, "med": 70, "low": 35},
+    "PHEV": {"high": 90, "med": 85, "low": 75},
+    "EREV": {"high": 90, "med": 90, "low": 85}
+  },
+  "battery_swap_infrastructure": {"high": 95, "med": 55, "low": 20},
+  "competition_weights": {"presence": 0.70, "density": 0.30},
+  "confidence_values": {"high": 1.0, "medium": 0.7, "low": 0.4}
+}
+

@@ -1,0 +1,41 @@
+{
+  "top_weights": {
+    "market_size": 0.25,
+    "growth_potential": 0.25,
+    "consumer_affordability": 0.15,
+    "infrastructure_readiness": 0.15,
+    "competition_advantage": 0.20
+  },
+  "internal_weights": {
+    "market_size": {
+      "auto_sales_volume": 0.45,
+      "vehicle_ownership": 0.30,
+      "population": 0.25
+    },
+    "growth_potential": {
+      "NEV_growth_rate": 0.60,
+      "penetration_stage": 0.20,
+      "policy_environment": 0.20
+    },
+    "consumer_affordability": {
+      "income_per_capita": 0.70,
+      "gdp_per_capita": 0.30
+    },
+    "competition_advantage": {
+      "competitor_presence": 0.60,
+      "competitor_density": 0.40
+    }
+  },
+  "level_scores": {
+    "high": 100,
+    "med": 60,
+    "low": 25
+  },
+  "penetration_stages": [
+    {"name": "emerging", "max_exclusive": 35, "score": 65},
+    {"name": "accelerating", "max_exclusive": 50, "score": 100},
+    {"name": "maturing", "max_exclusive": 65, "score": 80},
+    {"name": "mature", "max_exclusive": 101, "score": 55}
+  ]
+}
+

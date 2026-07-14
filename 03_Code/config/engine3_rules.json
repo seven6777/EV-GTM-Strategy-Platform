@@ -1,0 +1,44 @@
+{
+  "feature_weights": {
+    "positioning": 0.25,
+    "city_tier": 0.20,
+    "direct_operation_capability": 0.25,
+    "capital_level": 0.15,
+    "brand_stage": 0.05,
+    "channel_capability": 0.10
+  },
+  "scores": {
+    "positioning": {
+      "premium_technology": {"direct_sales": 100, "dealer": 45, "agent": 30, "hybrid": 85},
+      "mainstream_value": {"direct_sales": 50, "dealer": 100, "agent": 80, "hybrid": 70},
+      "family_practical": {"direct_sales": 70, "dealer": 75, "agent": 55, "hybrid": 100}
+    },
+    "city_tier": {
+      "tier1": {"direct_sales": 100, "dealer": 65, "agent": 35, "hybrid": 90},
+      "new_tier1": {"direct_sales": 95, "dealer": 75, "agent": 45, "hybrid": 95},
+      "tier2": {"direct_sales": 55, "dealer": 100, "agent": 80, "hybrid": 90},
+      "tier3+": {"direct_sales": 30, "dealer": 100, "agent": 95, "hybrid": 70}
+    },
+    "direct_operation_capability": {
+      "low": {"direct_sales": 15, "dealer": 100, "agent": 90, "hybrid": 60},
+      "medium": {"direct_sales": 70, "dealer": 80, "agent": 75, "hybrid": 100},
+      "high": {"direct_sales": 100, "dealer": 55, "agent": 45, "hybrid": 90}
+    },
+    "capital_level": {
+      "low": {"direct_sales": 20, "dealer": 85, "agent": 100, "hybrid": 55},
+      "medium": {"direct_sales": 65, "dealer": 90, "agent": 85, "hybrid": 100},
+      "high": {"direct_sales": 100, "dealer": 75, "agent": 60, "hybrid": 95}
+    },
+    "brand_stage": {
+      "startup": {"direct_sales": 60, "dealer": 55, "agent": 90, "hybrid": 80},
+      "growth": {"direct_sales": 85, "dealer": 85, "agent": 75, "hybrid": 100},
+      "mature": {"direct_sales": 90, "dealer": 100, "agent": 60, "hybrid": 90}
+    },
+    "channel_capability": {
+      "low": {"direct_sales": 75, "dealer": 35, "agent": 80, "hybrid": 50},
+      "medium": {"direct_sales": 70, "dealer": 85, "agent": 85, "hybrid": 100},
+      "high": {"direct_sales": 80, "dealer": 100, "agent": 70, "hybrid": 95}
+    }
+  }
+}
+
